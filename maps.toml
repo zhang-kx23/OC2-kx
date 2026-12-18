@@ -18,6 +18,4 @@ name_i18n.zh-CN = "kx"
 name_i18n.en = "kx"
 group_i18n.zh-CN = "kx"
 group_i18n.en = "kx"
-note_i18n.zh-CN = ""
-note_i18n.en = ""
 asset_rules = [{ type = "glob", value = "kx-v*.zip" }]
